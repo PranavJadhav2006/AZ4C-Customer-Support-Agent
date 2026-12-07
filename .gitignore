@@ -1,0 +1,6 @@
+data/orders.json
+data/policy.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
